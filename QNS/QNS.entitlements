@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Intentionally empty for release builds.
+
+	  QNS must spawn /usr/sbin/arp, /sbin/ping, optional fping/snmp*.
+	  Do NOT enable App Sandbox and do NOT codesign with network sandbox
+	  entitlements — that has been observed to yield empty ARP tables.
+
+	  build.sh uses plain ad-hoc codesign (no --entitlements), same as PowerTop.
+	-->
+</dict>
+</plist>

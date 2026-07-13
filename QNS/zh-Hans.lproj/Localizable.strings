@@ -1,0 +1,126 @@
+/* QNS 简体中文 */
+
+"app_name" = "QNS";
+"scan_sessions" = "扫描会话";
+"network_range" = "网段";
+"start_scan" = "扫描";
+"stop_scan" = "停止扫描";
+"export_csv" = "导出CSV";
+"local_ip" = "本机IP: %@";
+"devices_found" = "发现 %d 个设备";
+"devices_shown" = "(显示 %d 个)";
+"devices_selected" = "已选择 %d 个设备";
+"filter_placeholder" = "过滤…";
+"unknown" = "未知";
+"scanning" = "扫描中...";
+"none" = "无";
+"ready" = "就绪";
+"empty_scan_hint" = "点击「扫描」开始扫描当前网段";
+"current_range" = "当前网段: %@";
+"reset_title" = "重置应用数据";
+"reset_message" = "这将删除所有扫描会话和结果数据，此操作不可撤销。";
+"cancel" = "取消";
+"reset" = "重置";
+"export_sessions" = "导出会话";
+"import_sessions" = "导入会话";
+"more_actions" = "更多操作";
+"reset_data_help" = "重置数据";
+"new_session_help" = "新建扫描会话";
+"select_mac_format" = "选择MAC地址格式";
+"select_mac_format_body" = "请选择导出CSV时使用的MAC地址格式：";
+"mac_format_cisco" = "Cisco格式";
+"mac_format_windows" = "Windows格式";
+"mac_format_unix" = "Unix/Linux格式";
+"mac_format_huawei" = "华为格式";
+"mac_format_cisco_desc" = "4位一组，点号分隔";
+"mac_format_windows_desc" = "2位一组，短横杠分隔";
+"mac_format_unix_desc" = "2位一组，冒号分隔";
+"mac_format_huawei_desc" = "4位一组，短横杠分隔";
+"copy_ip" = "复制IP地址";
+"copy_vendor" = "复制厂商信息";
+"copy_hostname" = "复制主机名";
+"no_mac" = "无MAC地址信息";
+"cisco_format" = "Cisco格式";
+"windows_format" = "Windows格式";
+"unix_format" = "Unix/Linux格式";
+"huawei_format" = "华为格式";
+"session_never_scanned" = "未扫描";
+"session_just_now" = "刚刚";
+"session_minutes_ago" = "%d分钟前";
+"session_hours_ago" = "%d小时前";
+"session_days_ago" = "%d天前";
+"task_mdns" = "mDNS查询中...";
+"task_hostname" = "解析主机名…";
+"task_hostname_fast" = "主机名 (mDNS/LLMNR/DNS)…";
+"task_hostname_netbios" = "主机名 (NetBIOS)…";
+"task_hostname_snmp" = "主机名 (SNMP)…";
+"task_arp_fill" = "补全MAC地址...";
+"task_snmp" = "SNMP 代理发现…";
+"task_snmp_arp" = "SNMP 读取交换机 ARP…";
+"snmp_version_note" = "自动发现仅使用 SNMP v2c；手动配置可选 v1 或 2c（community）。暂不支持 SNMPv3。";
+"task_tcp_discover" = "TCP 补发现剩余主机…";
+"task_enrich" = "主机名 / 厂商 / 端口…";
+"task_scan_done" = "扫描完成";
+"proxy_port_scan_warning" = "检测到本机网络代理/增强模式（如 Surge、Clash 的 TUN）可能拦截 TCP 探测，开放端口无法可靠扫描。请关闭代理或增强模式后重新扫描。";
+"proxy_port_scan_dismiss" = "知道了";
+"scan_results_default" = "扫描结果";
+"col_ip" = "IP";
+"col_mac" = "MAC";
+"col_vendor" = "厂商";
+"col_method" = "方法";
+"col_hostname" = "主机名";
+"col_ports" = "开放端口";
+"unknown_vendor" = "未知厂商";
+"vendor_privacy_mac" = "随机/本地 MAC";
+"vendor_invalid_mac" = "无效/占位 MAC";
+"menu_about" = "关于 QNS";
+
+/* Sidebar & session rows */
+"session_device_count" = "%d 个设备";
+"ctx_edit_description" = "编辑描述";
+"ctx_snmp_config" = "SNMP 配置";
+"delete" = "删除";
+
+/* New / edit session sheets */
+"new_session_title" = "新建扫描会话";
+"label_network_range" = "网段范围:";
+"placeholder_network_range" = "例如: 192.168.1.0/24";
+"label_description_optional" = "描述 (可选):";
+"placeholder_description" = "例如: 办公室网络";
+"create" = "创建";
+"save" = "保存";
+"edit_description_title" = "编辑会话描述";
+"label_session_network" = "网段: %@";
+"label_description" = "描述:";
+
+/* SNMP sheet */
+"snmp_config_title" = "SNMP 配置";
+"label_snmp_gateway" = "网关/交换机 IP:";
+"placeholder_snmp_gateway" = "例如: 10.237.153.1";
+"label_snmp_community" = "Community 字符串:";
+"placeholder_snmp_community" = "默认: public";
+"label_snmp_version" = "SNMP 版本:";
+"snmp_version_picker" = "版本";
+
+/* Table & filter */
+"filter_devices_placeholder" = "过滤设备（IP、MAC、厂商、主机名、端口…）";
+"context_copy_mac" = "复制 MAC 地址";
+"context_copy_other" = "复制其他信息";
+
+/* Scan tasks */
+"task_scan_range" = "扫描网段 %@";
+"task_error_no_ips" = "错误：无法生成 IP 列表";
+"task_fast_discovery" = "快速主机发现…";
+
+/* CSV */
+"csv_sessions_header_network" = "网段";
+"csv_sessions_header_description" = "描述";
+"csv_export_header" = "IP,MAC,厂商,方法,端口,时间";
+
+/* Import / export logs */
+"log_export_success" = "导出成功: %@";
+"log_export_failed" = "导出失败: %@";
+"log_import_failed" = "导入失败: %@";
+"log_file_access_denied" = "无法访问文件";
+"log_import_success" = "已导入 %d 个会话";
+"log_read_file_failed" = "读取文件失败: %@";

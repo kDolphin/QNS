@@ -1,0 +1,126 @@
+/* QNS English */
+
+"app_name" = "QNS";
+"scan_sessions" = "Scan Sessions";
+"network_range" = "Network";
+"start_scan" = "Scan";
+"stop_scan" = "Stop Scan";
+"export_csv" = "Export CSV";
+"local_ip" = "Local IP: %@";
+"devices_found" = "Found %d devices";
+"devices_shown" = "(showing %d)";
+"devices_selected" = "%d selected";
+"filter_placeholder" = "Filter…";
+"unknown" = "Unknown";
+"scanning" = "Scanning…";
+"none" = "None";
+"ready" = "Ready";
+"empty_scan_hint" = "Click Scan to scan this network range";
+"current_range" = "Range: %@";
+"reset_title" = "Reset App Data";
+"reset_message" = "This deletes all scan sessions and results. This cannot be undone.";
+"cancel" = "Cancel";
+"reset" = "Reset";
+"export_sessions" = "Export Sessions";
+"import_sessions" = "Import Sessions";
+"more_actions" = "More";
+"reset_data_help" = "Reset data";
+"new_session_help" = "New scan session";
+"select_mac_format" = "Choose MAC format";
+"select_mac_format_body" = "Choose the MAC address format used in the CSV export:";
+"mac_format_cisco" = "Cisco";
+"mac_format_windows" = "Windows";
+"mac_format_unix" = "Unix/Linux";
+"mac_format_huawei" = "Huawei";
+"mac_format_cisco_desc" = "4 hex digits, dotted";
+"mac_format_windows_desc" = "2 hex digits, hyphen";
+"mac_format_unix_desc" = "2 hex digits, colon";
+"mac_format_huawei_desc" = "4 hex digits, hyphen";
+"copy_ip" = "Copy IP";
+"copy_vendor" = "Copy vendor";
+"copy_hostname" = "Copy hostname";
+"no_mac" = "No MAC address";
+"cisco_format" = "Cisco format";
+"windows_format" = "Windows format";
+"unix_format" = "Unix/Linux format";
+"huawei_format" = "Huawei format";
+"session_never_scanned" = "Never scanned";
+"session_just_now" = "Just now";
+"session_minutes_ago" = "%d min ago";
+"session_hours_ago" = "%d h ago";
+"session_days_ago" = "%d d ago";
+"task_mdns" = "mDNS lookup…";
+"task_hostname" = "Resolving hostnames…";
+"task_hostname_fast" = "Hostnames (mDNS/LLMNR/DNS)…";
+"task_hostname_netbios" = "Hostnames (NetBIOS)…";
+"task_hostname_snmp" = "Hostnames (SNMP)…";
+"task_arp_fill" = "Resolving MAC addresses…";
+"task_snmp" = "SNMP agent discovery…";
+"task_snmp_arp" = "Reading switch ARP via SNMP…";
+"snmp_version_note" = "Auto-discovery uses SNMP v2c only. Manual config supports v1 or v2c (community string). SNMPv3 is not supported yet.";
+"task_tcp_discover" = "TCP discovery (remaining)…";
+"task_enrich" = "Hostname / vendor / ports…";
+"task_scan_done" = "Scan complete";
+"proxy_port_scan_warning" = "Local proxy / enhanced mode (e.g. Surge, Clash TUN) appears to intercept TCP probes, so open ports cannot be scanned reliably. Turn off the proxy or enhanced/TUN mode, then scan again.";
+"proxy_port_scan_dismiss" = "Dismiss";
+"scan_results_default" = "scan_results";
+"col_ip" = "IP";
+"col_mac" = "MAC";
+"col_vendor" = "Vendor";
+"col_method" = "Method";
+"col_hostname" = "Hostname";
+"col_ports" = "Open Ports";
+"unknown_vendor" = "Unknown vendor";
+"vendor_privacy_mac" = "Randomized / local MAC";
+"vendor_invalid_mac" = "Invalid / placeholder MAC";
+"menu_about" = "About QNS";
+
+/* Sidebar & session rows */
+"session_device_count" = "%d devices";
+"ctx_edit_description" = "Edit Description";
+"ctx_snmp_config" = "SNMP Configuration";
+"delete" = "Delete";
+
+/* New / edit session sheets */
+"new_session_title" = "New Scan Session";
+"label_network_range" = "Network range:";
+"placeholder_network_range" = "e.g. 192.168.1.0/24";
+"label_description_optional" = "Description (optional):";
+"placeholder_description" = "e.g. Office network";
+"create" = "Create";
+"save" = "Save";
+"edit_description_title" = "Edit Session Description";
+"label_session_network" = "Network: %@";
+"label_description" = "Description:";
+
+/* SNMP sheet */
+"snmp_config_title" = "SNMP Configuration";
+"label_snmp_gateway" = "Gateway / switch IP:";
+"placeholder_snmp_gateway" = "e.g. 10.237.153.1";
+"label_snmp_community" = "Community string:";
+"placeholder_snmp_community" = "Default: public";
+"label_snmp_version" = "SNMP version:";
+"snmp_version_picker" = "Version";
+
+/* Table & filter */
+"filter_devices_placeholder" = "Filter devices (IP, MAC, vendor, hostname, ports…)";
+"context_copy_mac" = "Copy MAC Address";
+"context_copy_other" = "Copy Other Information";
+
+/* Scan tasks */
+"task_scan_range" = "Scanning %@";
+"task_error_no_ips" = "Error: could not build IP list";
+"task_fast_discovery" = "Fast host discovery…";
+
+/* CSV */
+"csv_sessions_header_network" = "Network";
+"csv_sessions_header_description" = "Description";
+"csv_export_header" = "IP,MAC,Vendor,Method,Ports,Time";
+
+/* Import / export logs */
+"log_export_success" = "Export succeeded: %@";
+"log_export_failed" = "Export failed: %@";
+"log_import_failed" = "Import failed: %@";
+"log_file_access_denied" = "Cannot access file";
+"log_import_success" = "Imported %d sessions";
+"log_read_file_failed" = "Read file failed: %@";
